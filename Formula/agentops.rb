@@ -5,21 +5,21 @@
 class Agentops < Formula
   desc "Optional AgentOps CLI for deterministic repository checks and evidence linking"
   homepage "https://github.com/boshu2/agentops"
-  version "3.11.0"
+  version "3.12.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/boshu2/agentops/releases/download/v3.11.0/ao-darwin-amd64.tar.gz"
-      sha256 "643fbb4fff7ec85fe14060f08473b8f9f3f25ea97de3eed6634b070b929b4166"
+      url "https://github.com/boshu2/agentops/releases/download/v3.12.0/ao-darwin-amd64.tar.gz"
+      sha256 "c0cd989ca8bfcb6e76b6b927314f376ecdce772e01f10cc7968e034a31c6de39"
 
       define_method(:install) do
         bin.install "ao"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/boshu2/agentops/releases/download/v3.11.0/ao-darwin-arm64.tar.gz"
-      sha256 "844ac8eaffaa3df83358aaccb615d89f9807c8d132d1dc2165de14f8fcf68c38"
+      url "https://github.com/boshu2/agentops/releases/download/v3.12.0/ao-darwin-arm64.tar.gz"
+      sha256 "06e09691cfcdb7a84717a1b8e0fbfbe7eb3d977c858df00f4d51d999302089c6"
 
       define_method(:install) do
         bin.install "ao"
@@ -29,15 +29,15 @@ class Agentops < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/boshu2/agentops/releases/download/v3.11.0/ao-linux-amd64.tar.gz"
-      sha256 "984809ef6dcac0d9c80ae96c5dc8e50321e89243f97cd809c0cac849635a6239"
+      url "https://github.com/boshu2/agentops/releases/download/v3.12.0/ao-linux-amd64.tar.gz"
+      sha256 "1c233bf87bdfbcbf600ff828e26867eacae269d8ff5b54f3d990b0b4be6cda11"
       define_method(:install) do
         bin.install "ao"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/boshu2/agentops/releases/download/v3.11.0/ao-linux-arm64.tar.gz"
-      sha256 "3e0cc814aa07a3f774b01793baecf5effad30ebe3933e079c64e8d53013039a6"
+      url "https://github.com/boshu2/agentops/releases/download/v3.12.0/ao-linux-arm64.tar.gz"
+      sha256 "160bac589dcec3bdf9554a98e3a987afadd21efa36e3821c4abda3a2638ac30e"
       define_method(:install) do
         bin.install "ao"
       end
